@@ -1,8 +1,13 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-  </li>
-</ul>
+- [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+
+- [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+
+<details><summary>Usage</summary><p>
+
+* [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+* [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+* [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+</p></details>
+
+- [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
